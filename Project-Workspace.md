@@ -9,7 +9,6 @@ There are two submodules currently:
 ```
 git pull
 git submodule update --init --recursive
-
 ```
 Note that this may take a while for the first time, as `pico-sdk` has its own submodules and we need to fetch all of them recursively.
 
