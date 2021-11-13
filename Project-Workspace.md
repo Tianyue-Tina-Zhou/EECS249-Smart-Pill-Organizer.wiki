@@ -37,7 +37,7 @@ Connect Pico while pressing the `BOOTSEL` button on chip. It will be recognized 
 
 ## Notes
 1. A very rough demo is included, which will blink the on-board LED.
-2. Currently the reactor code is not run properly, I suspect it is because our current missing clock support. Once that is done, the demo code should work. I tried get rid of the `reactor.c` import, include a `main` function in the generated `Main.c` file and call the generated reactor method directly, it works well. So I guess the building procedure is fine. We shall revisit this if it's still not working after clock is implemented.
+2. Currently the demo code is not run properly, I suspect it is because clock support is not yet implemented. Once that is done, the demo code should work. I tried get rid of the `reactor.c` import, include a `main` function in the generated `Main.c` file and call the generated reactor method directly, it works well. So I guess the building procedure is fine. We shall revisit this if it's still not working after clock is implemented.
 3. All Pico related support files are in the `product/lib-support/core/platform/` folder, including both clock and thread support files. The basic function signature is provided in the template, but no implementation yet.
 4. We probably need to change `lf_tag_64_32.h` as Pico's rp2040 processor is 32 bit instead of 64 bit.
 5. I changed `product/lib-support/core/platform.h` to remove platform checking, it will reference to `lf_pico_support.h` directly.
